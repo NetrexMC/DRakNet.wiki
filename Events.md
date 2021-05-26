@@ -1,5 +1,3 @@
-## Events
-
 Events are used to communicate binary information from RakNet to the Server.
 
 ## Connection Accepted
